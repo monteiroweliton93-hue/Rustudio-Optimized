@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.rsprof
+*.json.tmp
+before-report.json
+after-report.json
